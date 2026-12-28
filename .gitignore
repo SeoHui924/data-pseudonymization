@@ -1,0 +1,10 @@
+*
+!/.gitignore
+!/README.md
+!/example-output.txt
+!/.github/
+!/.github/workflows/
+!/.github/workflows/tests.yml
+!/demo.py
+!/test_transform.py
+!/transform.py

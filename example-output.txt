@@ -1,0 +1,6 @@
+row,alias,date,status
+1,STUDY-0001,2024-02-28,mapped
+2,STUDY-0001,2024-02-28,mapped
+3,STUDY-0002,2024-02-28,mapped
+4,,,unmapped
+5,,,invalid
